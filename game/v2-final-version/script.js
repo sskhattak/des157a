@@ -2,6 +2,7 @@
     'use strict';
     console.log('reading JS');
 
+    //game
     const sections = document.querySelectorAll('section');
 
     /*
@@ -135,5 +136,15 @@
     function showCurrentScore(){
         score.innerHTML = `<p>Current score: <strong>${gameData.players[0]}: ${gameData.score[0]}</strong> and <strong>${gameData.players[1]}: ${gameData.score[1]}</strong></p>`;
     }
+
+    //audio
+    function playAudio(){
+        const bttnClick = document.querySelector('#buttonclick');
+        bttnClick.play()
+    }
+    const buttons = document.querySelectorAll('button');
+    buttons.forEach((button) => {
+        button.addEventListener('click', playAudio)
+    } )
 
 })();
