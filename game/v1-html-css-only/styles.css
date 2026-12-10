@@ -1,0 +1,208 @@
+body {
+    font-family: "Chelsea Market", sans-serif;
+    background-color: #fff5ee;
+    max-width: 1000px;
+    margin: auto;
+}
+
+header {
+    display: block;
+    background-color: #dffa93;
+    text-align: center;
+    max-width: 1000px;
+    position: relative;
+    border-bottom: solid 5px #2d6e27;
+}
+
+#portalbtn {
+    background-color: #dffa93;
+    color: #3a312a;
+    font-family: "Chelsea Market", sans-serif;
+    font-size: 16px;
+    width: fit-content;
+    padding: 5px 10px 5px 10px;
+    border: solid 3px #2d6e27;
+    border-radius: 10px;
+    transition: 250ms ease;
+    text-decoration: none;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+#portalbtn:hover {
+    background-color: #2d6e27;
+    color: #fdeee4;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: "Freckle Face", sans-serif;
+    font-size: 36px;
+    color: #3a312a;
+    margin: 0;
+    padding: 20px 0 0 0;
+}
+
+h2 {
+    font-family: "Chelsea Market", sans-serif;
+    font-size: 18px;
+    color: #3a312a;
+    margin: 0;
+    padding: 5px 0 20px 0;
+}
+
+#score h2 {
+    padding: 0;
+}
+
+p {
+    font-family: "Chelsea Market", sans-serif;
+    font-size: 16px;
+    color: #3a312a;
+    margin: 0;
+    padding-bottom: 5px;
+}
+
+#gameintro h2 {
+    padding: 25px 50px 0 50px;
+}
+
+#gameintro p {
+    padding: 20px 50px 0 50px;
+}
+
+button {
+    display: block;
+    font-family: "Freckle Face", sans-serif;
+    font-size: 24px;
+    background-color: #dffa93;
+    color: #3a312a;
+    margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: solid 3px #2d6e27;
+    border-radius: 12px;
+    transition: 150ms linear;
+}
+
+button:hover {
+    background-color: #2d6e27;
+    color: #fdeee4;
+}
+
+.hidden {
+    display: none;
+}
+
+#gameintro {
+    background-color: #fff5ee;
+}
+
+div {
+    padding: 20px;
+    position: relative;
+}
+
+section {
+    position: relative;
+}
+
+/* game screen */
+
+#gamebg {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+#bird1 {
+    position: absolute;
+    top: 225px;
+    left: 0;
+}
+
+#bird2 {
+    position: absolute;
+    top: 240px;
+    left: 600px;
+}
+
+#dicebg {
+    position: absolute;
+    top: 150px;
+    left: 325px;
+}
+
+#gamecontrol {
+    display: block;
+    background-color: #dffa93;
+    padding: 10px 5px;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    z-index: 1;
+    border: solid 3px #2d6e27;
+    border-radius: 10px;
+}
+
+#gamecontrol h2 {
+    display: block;
+    background-color: #dffa93;
+    text-align: center;
+    width: 225px;
+    height: 10px;
+}
+
+#startgame, #quit {
+    margin: auto;
+}
+
+#score {
+    display: block;
+    background-color: #dffa93;
+    padding: 15px;
+    position: absolute;
+    top: 50px;
+    left: 500px;
+    transform: translate(-50%, -50%);
+    border: solid 3px #2d6e27;
+    border-radius: 10px;
+}
+
+#game {
+    position: absolute;
+    top: 200px;
+    left: 475px;
+}
+
+#game p {
+    display: block;
+    background-color: #dffa93;
+    font-size: 18px;
+    text-align: center;
+    width: 325px;
+    padding: 10px;
+    transform: translate(-50%, -250%);
+    border: solid 3px #2d6e27;
+    border-radius: 10px;
+}
+
+#game img {
+    position: relative;
+    transform: translate(-100%, -100%);
+}
+
+#actions {
+    display: flex;
+    column-gap: 5px;
+    position: absolute;
+    top: 350px;
+    left: 500px;
+    transform: translate(-50%, -50%);
+}
