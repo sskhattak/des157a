@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seed Stuffers!</title>
+
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+	
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chelsea+Market&family=Freckle+Face&display=swap" rel="stylesheet">
+
+    <link href="styles.css" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Seed Stuffers!</h1>
+        <h2>Stuff your beak fast before another bird disturbs your hoarding!</h2>
+
+        <div id="portalbtn"><a href="../../index.html">&larr; Return to Portal Page</a></div>
+    </header>
+
+    <section id="gameintro">
+        <p>You find yourself as a little bird living by a bird feeder, which helps you feed yourself as the days get colder. However, it has been more difficult recently to scrounge for your favorite seeds due to other critters and birds ravishing the supply first.</p>
+        <p>Now, you must claw your way through the early birds to fill your cheeks as much as possible to have more time to cozy up in the colder weather.</p>
+        
+        <h2>Hoarding Rules:</h2>
+        <p>You find yourself facing off another bird with the same beak stuffing idea. The bird whose turn it is to stockpile rolls two dice, the total of which equal the number of seeds they swipe, and they can keep rolling until either die results in a "one". If this occurs, that bird's turn ends and it becomes the other bird's turn. If one bird feels that they need a moment to adjust their mouth stockpile, they can end their turn to pass to the other bird. The first bird to stash 50 seeds gets to fly away, just in time before another critter comes to ravage the birdfeeder.</p>
+        <p>If one bird rolls two "ones" (eagle eyes), another bird swoops in and startles the seeds out of your beak. So don't be too greedy.</p>
+        <button id="playgame">Get to pecking!</button>
+        
+    </section>
+
+    <section id="gamescreen" class="hidden">
+
+
+        <img id="gamebg" src="images/gamebg.png" alt="game background" width="1000" height="575">
+        <img id="bird1" src="images/americangoldfinch.png" alt="player one" width="445" height="325">
+        <img id="bird2" src="images/chestnutchickadee.png" alt="player two" width="400" height="300">
+        <img id="dicebg" src="images/dicebg.png" alt="dice background" width="350" height="150">
+
+        <div id="gamecontrol">
+            <h2>Start game?</h2>
+            <button id="startgame">Meeep meeeep!</button>
+        </div>
+
+        <div id="game"></div>
+        <div id="actions"></div>
+        <div id="score">
+            <p>Reach 50 points to win!</p>
+        </div>
+
+    </section>
+
+    <section id="winscreen">
+        <!-- <img src="" alt="" width="" height="">
+        <img src="" alt="" width="" height=""> -->
+    </section>
+    
+</body>
+</html>
