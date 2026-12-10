@@ -1,5 +1,5 @@
 (function(){
-    'use strict'
+    'use strict';
     console.log('reading JS');
 
     const sections = document.querySelectorAll('section');
@@ -57,7 +57,7 @@
     } );
 
     function setUpTurn(){
-        game.innerHTML = `<p>Roll the dice for the ${gameData.players[gameData.index]}:</p>`;
+        game.innerHTML = `<h3>Roll the dice for the ${gameData.players[gameData.index]}:</h3>`;
         /* gets selected player based on index #*/
         actionArea.innerHTML = '<button id="roll">Roll the dice</button>';
 
@@ -75,7 +75,7 @@
         gameData.roll2 = Math.floor(Math.random() * 6) + 1;
         /* Math.floor rounds down, Math.ceil rounds up but could lead to a 0 */
 
-        game.innerHTML = `<p>Roll the dice for the ${gameData.players[gameData.index]}:</p>`;
+        game.innerHTML = `<h3>Roll the dice for the ${gameData.players[gameData.index]}:</3>`;
         game.innerHTML += `<img src="images/${gameData.dice[gameData.roll1-1]}"> <img src="images/${gameData.dice[gameData.roll2-1]}">`;
 
         gameData.rollSum = gameData.roll1 + gameData.roll2;
@@ -91,25 +91,26 @@
             gameData.index ? (gameData.index = 0) : (gameData.index = 1);
             /* if it's the first one it's true, if it's the second one it's false */
             showCurrentScore();
-            setTimeout( setUpTurn, 2000 );
+            setTimeout( setUpTurn, 2500 );
         } else if(gameData.roll1 === 1 || gameData.roll2 === 1){
             /* ternary operator below changes players */
             gameData.index ? (gameData.index = 0) : (gameData.index = 1);
 
-            game.innerHTML += `<p>You rolled a one! Switching to ${gameData.players[gameData.index]}</p>`;
-            setTimeout( setUpTurn, 2000 );
+            game.innerHTML += `<p>You rolled a one! Switching to ${gameData.players[gameData.index]}.</p>`;
+            setTimeout( setUpTurn, 2500 );
 
             console.log('one of your two dice was a one');
         } else {
             gameData.score[gameData.index] = gameData.score[gameData.index] + gameData.rollSum;
 
-            actionArea.innerHTML = '<button id="rollagain">Roll again</button><button id="pass">Pass</button>';
+            actionArea.innerHTML = '<button id="rollagain">Roll again</button><button id="pass">End turn</button>';
             
             document.querySelector('#rollagain').addEventListener('click', function(){
                 throwDice();
             } );
 
             document.querySelector('#pass').addEventListener('click', function(){
+                gameData.index ? (gameData.index = 0) : (gameData.index = 1);
                 setUpTurn();
             } );
 

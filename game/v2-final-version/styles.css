@@ -1,15 +1,17 @@
 body {
     font-family: "Chelsea Market", sans-serif;
-    background-color: #fff5ee;
+    background-color: #fdeee4;
     max-width: 1000px;
     margin: auto;
+    border: solid 5px #2d6e27;
+    border-top: none;
 }
 
 header {
     display: block;
     background-color: #dffa93;
     text-align: center;
-    max-width: 1000px;
+    width: 1000px;
     position: relative;
     border-bottom: solid 5px #2d6e27;
 }
@@ -101,7 +103,9 @@ button:hover {
 }
 
 #gameintro {
-    background-color: #fff5ee;
+    background-color: #fdeee4;
+    padding-left: 50px;
+    padding-right: 50px;
 }
 
 div {
@@ -114,6 +118,10 @@ section {
 }
 
 /* game screen */
+
+#gamescreen {
+    height: 575px;
+}
 
 #gamebg {
     position: relative;
@@ -168,11 +176,15 @@ section {
     background-color: #dffa93;
     padding: 15px;
     position: absolute;
-    top: 50px;
+    top: 32px;
     left: 500px;
     transform: translate(-50%, -50%);
     border: solid 3px #2d6e27;
     border-radius: 10px;
+}
+
+#score p {
+    padding: 0;
 }
 
 #game {
@@ -181,28 +193,42 @@ section {
     left: 475px;
 }
 
-#game p {
+#game h3 {
     display: block;
     background-color: #dffa93;
+    color: #3a312a;
     font-size: 18px;
     text-align: center;
     width: 325px;
     padding: 10px;
-    transform: translate(-50%, -250%);
+    transform: translate(-50%, -300%);
     border: solid 3px #2d6e27;
     border-radius: 10px;
 }
 
 #game img {
     position: relative;
-    transform: translate(-100%, -100%);
+    transform: translate(-100%, -150%);
+}
+
+#game p {
+    display: block;
+    background-color: #dffa93;
+    color: #3a312a;
+    font-size: 18px;
+    text-align: center;
+    width: 325px;
+    padding: 10px;
+    transform: translate(-50%, -200%);
+    border: solid 3px #2d6e27;
+    border-radius: 10px;
 }
 
 #actions {
     display: flex;
     column-gap: 5px;
     position: absolute;
-    top: 350px;
+    top: 290px;
     left: 500px;
     transform: translate(-50%, -50%);
 }
