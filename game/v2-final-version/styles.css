@@ -117,6 +117,29 @@ section {
     position: relative;
 }
 
+audio {
+    width: 125px;
+    height: 40px;
+    position: absolute;
+    top: 525px;
+    left: 865px;
+    z-index: 1;
+}
+
+audio::-webkit-media-controls-enclosure {
+    background-color: #dffa93;
+    border: solid 3px #2d6e27;
+    border-radius: 12px;
+}
+/* you'd expect it to be much simpler to isolate native audio players to only some of their controls */
+
+audio::-webkit-media-controls-play-button, audio::-webkit-media-controls-timeline-container,
+audio::-webkit-media-controls-current-time-display,
+audio::-webkit-media-controls-time-remaining-display,
+audio::-webkit-media-controls-timeline {
+    display: none;
+}
+
 /* game screen */
 
 #gamescreen {
