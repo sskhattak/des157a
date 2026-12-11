@@ -129,8 +129,7 @@ p {
     font-size: 16px;
     line-height: 24px;
 }
-
-.caption {
+figcaption, .caption {
     font-family: "Montserrat", sans-serif;
     color: #6B1317;
     font-size: 12px;
@@ -138,6 +137,7 @@ p {
     font-style: italic;
     line-height: 16px;
     text-align: center;
+    margin-top: 10px;
 }
 
 a {
